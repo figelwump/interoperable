@@ -1,12 +1,16 @@
 # Signers
 
 - [AgentsORG](https://agents.org.in/): .yaml
+- [Anisota](https://anisota.net/): atproto
 - [Cecil](https://cecil.app/): .md, .yaml
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
 - [Doto](https://github.com/trevortomesh/doto): .doto
 - [EmptyOS](https://emptyos.com/): .html, .sqlite, git, mcp
+- [GitKB](https://gitkb.com/): .md, .yaml, mcp
 - [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
+- [illimité](https://illimite.io/): .md, .yaml, mcp
 - [Jo](https://tryjo.app/): .json
+- [JSON Canvas](https://jsoncanvas.org/): .canvas
 - [koru.do](https://koru.do/): .md, .textbundle, mcp
 - [Mains](https://mains.dev/): .sqlite, git
 - [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
@@ -14,15 +18,16 @@
 - [mdbase](https://mdbase.dev/): .md, .yaml, .base
 - [MeetingWords](https://meetingwords.org/): .md, .sqlite
 - [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, mcp
-- [Momentum](https://momentumachines.com/): .sqlite, git
 - [Mergio](https://owliai.com/mergio): .md, git
 - [Miyo](https://miyo.md/): .md, mcp
+- [Momentum](https://momentumachines.com/): .sqlite, git
 - [moss](https://mosspub.com/): .md, .json, .csv
 - [mysetup.ai](https://mysetup.ai/): .md, .json
 - [Obsidian](https://obsidian.md/): .md, .yaml, .canvas, .base, git
 - [Octarine](https://octarine.app/): .md
 - [OpenMachine](https://openmachine.app/): .md
 - [OpenWhispr](https://openwhispr.com/): .md, .sqlite
+- [Openza Tasks](https://openza.org/tasks/): .sqlite
 - [outl](https://outl.app/): .md
 - [Plaintask](https://plaintask.app/): .md, mcp
 - [Pompom](https://withpompom.com/): .md, .yaml, git
